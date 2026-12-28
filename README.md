@@ -1,24 +1,29 @@
-# Hi, I'm Pavel 👋
+# Pavel Pestov
 
-I'm an **AI & Full-Stack Developer** building SaaS products, AI integrations, automation, and reliable web applications.
+**AI & Full-Stack Developer.** I build AI features into real products: LLM integrations, speech-to-text, vision and multi-model orchestration, on Ruby on Rails, iOS and Shopify.
 
-### What I build
+🌐 [pavelpestov.com](https://pavelpestov.com) · [LinkedIn](https://www.linkedin.com/in/pestovpvl)
 
-- AI features for existing SaaS applications
-- AI assistants, RAG, and internal tools
-- Business workflow automation
-- Ruby on Rails applications and APIs
-- Shopify integrations
+### AI projects
 
-### Tech
+| Project | What it does | Stack |
+|---|---|---|
+| [AI Ensemble](https://pavelpestov.com/projects/ai-ensemble/) | One prompt, several LLMs, one explained answer | Rails 8 · OpenAI · Anthropic · Gemini |
+| [AI Media Assistant](https://pavelpestov.com/projects/ai-media-assistant/) | Telegram assistant: transcripts, summaries and answers for video, audio and text | Ruby · OpenAI API · yt-dlp · ffmpeg |
+| [Pressure Diary](https://pavelpestov.com/projects/pressure-diary/) | Blood pressure diary that reads values from a photo of the monitor | Rails 8 · OpenAI API (vision) |
+| [MemorizeApp](https://pavelpestov.com/projects/memorize/) | Flashcards with spaced repetition and AI-generated examples | Rails 8 · OpenAI API · Hotwire Native |
+| [Transcribe CLI](https://pavelpestov.com/projects/transcribe-cli/) | Drop a file into a folder, get a transcript | Ruby · ffmpeg · OpenAI API |
 
-Ruby on Rails · PostgreSQL · Redis · JavaScript / TypeScript ·
-OpenAI / Anthropic APIs · RAG · Docker · Shopify
+### iPhone apps
 
-### Shipped products
+- [DayPush](https://pavelpestov.com/apps/daypush/): daily push-up tracker
+- [Odomio](https://pavelpestov.com/apps/odomio/): offline fuel and mileage tracker
 
-I've built and released mobile and web products, including DayPush and Odomio.
+### Open source
 
-→ [See my apps](https://pavelpestov.com/apps/)
+- [eng-telegram-bot](https://github.com/pestovpvl/eng-telegram-bot): English vocabulary bot with Leitner spaced repetition
+- [rails-docker-template](https://github.com/pestovpvl/rails-docker-template): Docker setup for Rails with PostgreSQL and Redis
 
-🌐 [pavelpestov.com](https://pavelpestov.com)
+### Tools
+
+Ruby on Rails · PostgreSQL · Redis · Hotwire · iOS · Shopify · OpenAI, Anthropic and Gemini APIs · ffmpeg · Docker
