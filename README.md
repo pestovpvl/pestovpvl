@@ -8,11 +8,11 @@
 
 | Project | What it does | Stack |
 |---|---|---|
-| [AI Ensemble](https://pavelpestov.com/projects/ai-ensemble/) | One prompt, several LLMs, one explained answer | Rails 8 · OpenAI · Anthropic · Gemini |
+| [AI Ensemble](https://pavelpestov.com/projects/ai-ensemble/) | One prompt, several LLMs, one explained answer · [code](https://github.com/pestovpvl/ai_ensemble) | Rails 8 · OpenAI · Anthropic · Gemini |
 | [AI Media Assistant](https://pavelpestov.com/projects/ai-media-assistant/) | Telegram assistant: transcripts, summaries and answers for video, audio and text | Ruby · OpenAI API · yt-dlp · ffmpeg |
 | [Pressure Diary](https://pavelpestov.com/projects/pressure-diary/) | Blood pressure diary that reads values from a photo of the monitor | Rails 8 · OpenAI API (vision) |
 | [MemorizeApp](https://pavelpestov.com/projects/memorize/) | Flashcards with spaced repetition and AI-generated examples | Rails 8 · OpenAI API · Hotwire Native |
-| [Transcribe CLI](https://pavelpestov.com/projects/transcribe-cli/) | Drop a file into a folder, get a transcript | Ruby · ffmpeg · OpenAI API |
+| [Transcribe CLI](https://pavelpestov.com/projects/transcribe-cli/) | Drop a file into a folder, get a transcript · [code](https://github.com/pestovpvl/Ruby-Transcribe) | Ruby · ffmpeg · OpenAI API |
 
 ### iPhone apps
 
